@@ -8,11 +8,11 @@ This Blazor Server application showcases the fundamental features of the Blazor 
 
 ## Features
 
-- **[Templates](https://blazor.syncfusion.com/documentation/dropdown-list/templates/)** - Customize dropdown items and header content
-- **[Data Binding](https://blazor.syncfusion.com/documentation/dropdown-list/data-binding/)** - Connect to APIs and databases
-- **[Filtering](https://blazor.syncfusion.com/documentation/dropdown-list/filtering/)** - Implement search and filter capabilities
-- **[Cascading](https://blazor.syncfusion.com/documentation/dropdown-list/cascading/)** - Create dependent dropdown lists
-- **[Virtualization](https://blazor.syncfusion.com/documentation/dropdown-list/virtualization/)** - Handle large datasets efficiently
+- **[Templates](https://blazor.syncfusion.com/documentation/dropdown-list/templates)** - Customize dropdown items and header content
+- **[Data Binding](https://blazor.syncfusion.com/documentation/dropdown-list/data-binding)** - Connect to APIs and databases
+- **[Filtering](https://blazor.syncfusion.com/documentation/dropdown-list/filtering)** - Implement search and filter capabilities
+- **[Cascading](https://blazor.syncfusion.com/documentation/dropdown-list/cascading)** - Create dependent dropdown lists
+- **[Virtualization](https://blazor.syncfusion.com/documentation/dropdown-list/virtualization)** - Handle large datasets efficiently
 
 ## Prerequisites
 
